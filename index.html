@@ -42,7 +42,7 @@
   /* ---------- HERO ---------- */
   .hero {
     position: relative;
-    padding: max(16px, env(safe-area-inset-top)) 16px 0;
+    padding: max(12px, env(safe-area-inset-top)) 16px 0;
     background: #eef5fb;
     isolation: isolate;
   }
@@ -76,7 +76,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 10px;
-    margin-bottom: 16px;
+    margin-bottom: 12px;
   }
   .logo {
     display: block;
@@ -89,7 +89,7 @@
     font-weight: 700;
     text-transform: uppercase;
     text-align: center;
-    font-size: clamp(17px, 5.25vw, 25px);
+    font-size: clamp(16px, 5.05vw, 25px);
     line-height: 1.2;
     letter-spacing: 0;
     color: #0b5aa0;
@@ -112,13 +112,14 @@
   /* ---------- BOSHLIQ + MASHINALAR ---------- */
   .stage {
     position: relative;
-    margin: 12px -16px 0;
+    margin: 8px -16px 0;
   }
   .boss {
     display: block;
-    width: 64%;
-    max-width: 300px;
-    height: auto;
+    width: auto;
+    max-width: 64%;
+    height: clamp(215px, calc(100vh - 400px), 410px);
+    height: clamp(215px, calc(100svh - 400px), 410px);
     aspect-ratio: 408 / 560;
     object-fit: cover;
     object-position: top;
@@ -146,7 +147,7 @@
     position: relative;
     display: flex; align-items: center; justify-content: center; gap: 12px;
     width: 100%;
-    padding: 20px 16px;
+    padding: 17px 16px;
     border: 0;
     border-radius: 999px;
     background: linear-gradient(180deg, #2a86d6 0%, var(--blue) 55%, var(--blue-dark) 100%);
@@ -177,7 +178,7 @@
   .hint {
     position: relative;
     display: flex; align-items: center; justify-content: center; gap: 6px;
-    margin: 30px 10px 0;
+    margin: 16px 10px 0;
     white-space: nowrap;
     font-size: clamp(11px, 3.15vw, 15px);
     font-weight: 700;
@@ -199,8 +200,8 @@
   .timer {
     position: relative;
     width: max-content;
-    margin: 30px auto 0;
-    padding: 22px 26px 12px;
+    margin: 22px auto 0;
+    padding: 20px 24px 10px;
     border: 1.5px solid transparent;
     border-radius: 20px;
     background:
